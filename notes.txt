@@ -1,0 +1,22 @@
+----------------
+Before Submission:
+    ❗Ensure your regex is correct 
+    ❗Check if you can compare your baseball.py output to a peer's.
+
+----------------
+Grading:
+    1. Regular Expressions:
+        ⚠️regex1.txt correct 
+        ⚠️regex2.txt correct 
+        ⚠️regex3.txt correct 
+    
+    2. Baseball Stats Counter:
+        ✅Exclusively Python3 solution called baseball.py
+        ✅Correctly uses regex to extract data from files.
+        ✅Prints a message if path argument not provided
+        ⚠️Output is correct for all test cases.
+
+
+---------------
+Emojis
+⚠️✅❌❗
